@@ -22,4 +22,6 @@ Ordered list
 
 > Dragon said: This is blah blah
 
+![logo](logo.jpg)
+
 ABC
